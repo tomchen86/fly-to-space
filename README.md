@@ -3,7 +3,7 @@
 A small vertical-scrolling space shooter that runs in the browser, written in plain JavaScript on an HTML
 canvas with no framework or library.
 
-**[Play it here](https://tomchen86.github.io/fly-to-space/)** (needs a keyboard)
+**[Play it here](https://tomchen.dev/fly-to-space/)** (needs a keyboard)
 
 I made it on my own as the final project for a JavaScript web programming course in January 2021.
 
