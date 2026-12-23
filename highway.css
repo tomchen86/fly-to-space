@@ -1,0 +1,11 @@
+body {
+    text-align: center;
+}
+canvas {
+
+    border:1px solid #d3d3d3;
+    background-color: #f1f1f1;
+    z-index: 0;
+    max-height: calc(100vh - 24px); /* fit the window, so Space does not scroll the page */
+
+}
